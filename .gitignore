@@ -1,0 +1,26 @@
+node_modules
+.output
+dist
+.nitro
+.vinxi
+*.local
+.tanstack
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# Playwright / local test artifacts
+test-results/
+playwright-report/
+blob-report/
+test.png
+test.wav
+
+# Large binaries (copied from node_modules on postinstall)
+public/ffmpeg/*.wasm
+
